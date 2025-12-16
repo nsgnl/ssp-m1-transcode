@@ -49,7 +49,7 @@ ffmpeg -i "$INPUT_FILE" -hide_banner \
   - \
 | \
 
-# 2) Transcode M1Spatial-8 -> 7.1_M via Mach1Transcode
+# 2) Transcode M1Spatial-8 -> 5.1_C via Mach1Transcode
 "$TRANSODE_BIN" \
   -in-fmt M1Spatial-8 \
   -out-fmt 5.1_C \
